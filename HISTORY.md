@@ -4,6 +4,9 @@ Newest first.
 
 ## December 2026
 
+**smallnodeapp #8: Bump body-parser from 1.20.8 to 1.20.9** · [PR #8](https://github.com/travis-horton/smallnodeapp/pull/8) · merged 26.1214.0939 · v1.0.5
+- Behind the scenes: an automatic dependency update — "Bump body-parser from 1.20.8 to 1.20.9".
+
 **smallnodeapp #7: Dependabot's updates merge themselves** · [PR #7](https://github.com/travis-horton/smallnodeapp/pull/7) · merged 26.1214.0938 · v1.0.4
 - Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
 
