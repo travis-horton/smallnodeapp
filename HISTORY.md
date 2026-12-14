@@ -4,6 +4,9 @@ Newest first.
 
 ## December 2026
 
+**smallnodeapp #10: library updates retry their merge instead of getting stuck** · [PR #10](https://github.com/travis-horton/smallnodeapp/pull/10) · merged 26.1214.1001 · v1.0.7
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **smallnodeapp #9: Bump qs from 6.16.0 to 6.16.3** · [PR #9](https://github.com/travis-horton/smallnodeapp/pull/9) · merged 26.1214.0939 · v1.0.6
 - Behind the scenes: an automatic dependency update — "Bump qs from 6.16.0 to 6.16.3".
 
