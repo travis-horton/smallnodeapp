@@ -2,6 +2,11 @@
 
 Newest first.
 
+## December 2026
+
+**smallnodeapp #7: Dependabot's updates merge themselves** · [PR #7](https://github.com/travis-horton/smallnodeapp/pull/7) · merged 26.1214.0938 · v1.0.4
+- Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
+
 ## October 2026
 
 **smallnodeapp #6: the change log keeper, refreshed (current checkout step)** · [PR #6](https://github.com/travis-horton/smallnodeapp/pull/6) · merged 26.1017.1357 · v1.0.3
